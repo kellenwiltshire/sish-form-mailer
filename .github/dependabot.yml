@@ -4,8 +4,9 @@ updates:
   - package-ecosystem: bun
     directory: /client
     schedule:
-      interval: weekly
-      day: monday
+      interval: cron
+      cronjob: "0 0 * * 2#1"
+      timezone: America/Toronto
     cooldown:
       default-days: 7
     open-pull-requests-limit: 10
@@ -20,8 +21,9 @@ updates:
   - package-ecosystem: gomod
     directory: /
     schedule:
-      interval: weekly
-      day: monday
+      interval: cron
+      cronjob: "0 0 * * 2#1"
+      timezone: America/Toronto
     cooldown:
       default-days: 7
     open-pull-requests-limit: 10
@@ -36,8 +38,9 @@ updates:
   - package-ecosystem: github-actions
     directory: /
     schedule:
-      interval: weekly
-      day: monday
+      interval: cron
+      cronjob: "0 0 * * 2#1"
+      timezone: America/Toronto
     cooldown:
       default-days: 7
     open-pull-requests-limit: 10
@@ -52,8 +55,9 @@ updates:
   - package-ecosystem: docker
     directory: /
     schedule:
-      interval: weekly
-      day: monday
+      interval: cron
+      cronjob: "0 0 * * 2#1"
+      timezone: America/Toronto
     cooldown:
       default-days: 7
     open-pull-requests-limit: 5
@@ -68,8 +72,9 @@ updates:
   - package-ecosystem: docker-compose
     directory: /
     schedule:
-      interval: weekly
-      day: monday
+      interval: cron
+      cronjob: "0 0 * * 2#1"
+      timezone: America/Toronto
     cooldown:
       default-days: 7
     open-pull-requests-limit: 5
